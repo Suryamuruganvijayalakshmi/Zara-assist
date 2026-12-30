@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zara — Offline</title>
+    <style>
+      :root { color-scheme: dark light; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: #0b0f17;
+        color: #e5e9f5;
+        padding: 24px;
+      }
+      .card {
+        max-width: 440px;
+        width: 100%;
+        background: #131a27;
+        border: 1px solid rgba(148, 163, 184, 0.22);
+        border-radius: 20px;
+        padding: 28px;
+        text-align: center;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+      .orb {
+        width: 68px;
+        height: 68px;
+        margin: 0 auto 18px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 35% 35%, #22d3ee, #6366f1 65%, #1e1b4b);
+        opacity: 0.85;
+      }
+      h1 { margin: 0 0 10px; font-size: 1.35rem; }
+      p { margin: 0 0 18px; color: #a7b1c6; line-height: 1.55; font-size: 0.95rem; }
+      .note {
+        font-size: 0.85rem;
+        background: rgba(99, 102, 241, 0.12);
+        border: 1px solid rgba(99, 102, 241, 0.3);
+        border-radius: 12px;
+        padding: 12px;
+        color: #c7d2fe;
+        margin-bottom: 18px;
+      }
+      button {
+        appearance: none;
+        border: 0;
+        border-radius: 999px;
+        padding: 10px 22px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        background: linear-gradient(135deg, #6366f1, #22d3ee);
+        color: #08101c;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="orb" aria-hidden="true"></div>
+      <h1>You’re currently offline</h1>
+      <p>Zara’s interface is available offline, so you can still review local notes, reminders, and saved chat history.</p>
+      <div class="note">
+        AI replies and cloud-backed speech recognition require an active internet connection and are unavailable while offline.
+      </div>
+      <button type="button" onclick="window.location.reload()">Try reconnecting</button>
+    </main>
+  </body>
+</html>
